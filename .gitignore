@@ -1,0 +1,20 @@
+﻿# Exports and reports (can contain device and user data)
+*.csv
+*.xlsx
+*.json
+exports/
+output/
+reports/
+
+# Credentials and secrets
+*.pfx
+*.pem
+*.key
+*.env
+secrets/
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+Thumbs.db
